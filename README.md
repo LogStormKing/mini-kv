@@ -54,6 +54,7 @@ to a new file, which then replaces the old one in a single step.
 - Another one damages **every byte** before the last record, one at a time, and checks that the store notices each time.
 - `tools/CrashTest` kills a writing program again and again, and checks that nothing it had confirmed is lost.
   A run with 100 kills and 27,060 confirmed writes lost none.
+  None of these kills hit a write in the middle, which is why the first test exists.
 
 A real power cut was not tested, only imitated by cut files and by files that end with zeros.
 
