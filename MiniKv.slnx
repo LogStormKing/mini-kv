@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MiniKv/MiniKv.csproj" />
+    <Project Path="src/MiniKv.Cli/MiniKv.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MiniKv.Tests/MiniKv.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/Benchmark/Benchmark.csproj" />
+    <Project Path="tools/CrashTest/CrashTest.csproj" />
+  </Folder>
+</Solution>
